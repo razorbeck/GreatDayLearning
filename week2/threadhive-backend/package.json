@@ -2,8 +2,10 @@
   "name": "threadhive-backend",
   "version": "1.0.0",
   "scripts": {
+    "seed": "node scripts/seed.js",
     "queries": "node queries.js",
-    "populate": "node populate_db.js"
+    "populate": "node populate_db.js",
+    "crud-tests": "node scripts/crud-tests.js"
   },
   "type": "module",
   "keywords": [],

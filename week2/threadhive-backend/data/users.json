@@ -1,0 +1,72 @@
+[
+  {
+    "_id": "680100000000000000000001",
+    "name": "Avery Stone",
+    "email": "avery.stone@example.com",
+    "password": "SeedPass!0001",
+    "createdAt": "2026-01-26T09:00:00.000Z"
+  },
+  {
+    "_id": "680100000000000000000002",
+    "name": "Jordan Lee",
+    "email": "jordan.lee@example.com",
+    "password": "SeedPass!0002",
+    "createdAt": "2026-01-30T10:00:00.000Z"
+  },
+  {
+    "_id": "680100000000000000000003",
+    "name": "Priya Patel",
+    "email": "priya.patel@example.com",
+    "password": "SeedPass!0003",
+    "createdAt": "2026-02-03T11:00:00.000Z"
+  },
+  {
+    "_id": "680100000000000000000004",
+    "name": "Marcus Chen",
+    "email": "marcus.chen@example.com",
+    "password": "SeedPass!0004",
+    "createdAt": "2026-02-07T12:00:00.000Z"
+  },
+  {
+    "_id": "680100000000000000000005",
+    "name": "Elena Garcia",
+    "email": "elena.garcia@example.com",
+    "password": "SeedPass!0005",
+    "createdAt": "2026-02-11T13:00:00.000Z"
+  },
+  {
+    "_id": "680100000000000000000006",
+    "name": "Noah Kim",
+    "email": "noah.kim@example.com",
+    "password": "SeedPass!0006",
+    "createdAt": "2026-02-15T14:00:00.000Z"
+  },
+  {
+    "_id": "680100000000000000000007",
+    "name": "Sofia Martinez",
+    "email": "sofia.martinez@example.com",
+    "password": "SeedPass!0007",
+    "createdAt": "2026-02-19T09:30:00.000Z"
+  },
+  {
+    "_id": "680100000000000000000008",
+    "name": "Liam Johnson",
+    "email": "liam.johnson@example.com",
+    "password": "SeedPass!0008",
+    "createdAt": "2026-02-23T10:30:00.000Z"
+  },
+  {
+    "_id": "680100000000000000000009",
+    "name": "Maya Singh",
+    "email": "maya.singh@example.com",
+    "password": "SeedPass!0009",
+    "createdAt": "2026-02-27T11:30:00.000Z"
+  },
+  {
+    "_id": "68010000000000000000000a",
+    "name": "Ethan Brooks",
+    "email": "ethan.brooks@example.com",
+    "password": "SeedPass!0010",
+    "createdAt": "2026-03-03T12:30:00.000Z"
+  }
+]
